@@ -1,0 +1,5 @@
+2025-09-15 02:45:43,410 - __main__ - INFO - Application started
+2025-09-15 02:45:43,934 - __main__ - INFO - Processed 2 NetCDF files, created 134 chunks
+2025-09-15 02:45:44,842 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-09-15 02:45:47,695 - __main__ - INFO - Application stopped by user
+2025-09-15 02:45:47,700 - __main__ - INFO - Application session ended
